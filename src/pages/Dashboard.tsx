@@ -53,6 +53,11 @@ const ONLINE_CLASS_VIDEOS: Record<string, { id: string; title: string; descripti
       title: "গণিত — অনলাইন ক্লাস",
       description: "YouTube ভিডিওটি এই সাইটের মধ্যেই দেখা যাবে।",
     },
+    {
+      id: "foohpCdORbI",
+      title: "গণিত — পরিমিতি সম্পূর্ণ অধ্যায় (SSC-27)",
+      description: "YouTube ভিডিওটি এই সাইটের মধ্যেই দেখা যাবে।",
+    },
   ],
   "english-grammar": [
     {
