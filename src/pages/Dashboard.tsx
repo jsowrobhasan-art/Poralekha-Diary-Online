@@ -85,6 +85,13 @@ const ONLINE_CLASS_VIDEOS: Record<string, { id: string; title: string; descripti
       description: "YouTube ভিডিওটি এই সাইটের মধ্যেই দেখা যাবে।",
     },
   ],
+  biology: [
+    {
+      id: "MhXQHnm2l4E",
+      title: "জীববিজ্ঞান — অনলাইন ক্লাস",
+      description: "YouTube ভিডিওটি এই সাইটের মধ্যেই দেখা যাবে।",
+    },
+  ],
 };
 
 function OnlineClasses() {
