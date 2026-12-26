@@ -71,6 +71,20 @@ const ONLINE_CLASS_VIDEOS: Record<string, { id: string; title: string; descripti
       description: "YouTube ভিডিওটি এই সাইটের মধ্যেই দেখা যাবে।",
     },
   ],
+  geography: [
+    {
+      id: "rdSVbSWEWJQ",
+      title: "ভূগোল ও পরিবেশ — অনলাইন ক্লাস",
+      description: "YouTube ভিডিওটি এই সাইটের মধ্যেই দেখা যাবে।",
+    },
+  ],
+  history: [
+    {
+      id: "qBkzieMhBFc",
+      title: "বাংলাদেশের ইতিহাস ও বিশ্বসভ্যতা — অনলাইন ক্লাস",
+      description: "YouTube ভিডিওটি এই সাইটের মধ্যেই দেখা যাবে।",
+    },
+  ],
 };
 
 function OnlineClasses() {
