@@ -65,6 +65,11 @@ const ONLINE_CLASS_VIDEOS: Record<string, { id: string; title: string; descripti
       title: "English Grammar & Composition — অনলাইন ক্লাস",
       description: "YouTube ভিডিওটি এই সাইটের মধ্যেই দেখা যাবে।",
     },
+    {
+      id: "7F5p9HfpTtk",
+      title: "English Grammar & Composition — নতুন অনলাইন ক্লাস",
+      description: "YouTube ভিডিওটি এই সাইটের মধ্যেই দেখা যাবে।",
+    },
   ],
 };
 
